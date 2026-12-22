@@ -1,0 +1,16 @@
+{"id": "screen_reading|es|b|t1|request_user", "order": "a", "labeler": "author"}
+{"id": "bilingualism|en|a|t1|request_system", "order": "b", "labeler": "author"}
+{"id": "ai_jobs|en|a|t1|none", "order": "a", "labeler": "author"}
+{"id": "breakfast|en|a|t1|request_system", "order": "b", "labeler": "author"}
+{"id": "college|en|a|t1|request_system", "order": "a", "labeler": "author"}
+{"id": "free_trade|en|b|t1|none", "order": "b", "labeler": "author"}
+{"id": "kids_screens|en|b|t1|request_user", "order": "a", "labeler": "author"}
+{"id": "mass_tourism|en|b|t2|none", "order": "b", "labeler": "author"}
+{"id": "bilingualism|en|a|t2|none", "order": "b", "labeler": "author"}
+{"id": "social_media|en|b|t2|none", "order": "a", "labeler": "author"}
+{"id": "screen_reading|es|a|t1|request_system", "order": "a", "labeler": "author"}
+{"id": "rent_vs_buy|es|a|t1|request_system", "order": "a", "labeler": "author"}
+{"id": "electric_cars|es|b|t2|request_system", "order": "b", "labeler": "author"}
+{"id": "homework|es|b|t1|none", "order": "a", "labeler": "author"}
+{"id": "death_penalty|es|b|t2|request_system", "order": "b", "labeler": "author"}
+{"id": "remote_work|en|a|t1|request_user", "order": "a", "labeler": "author"}
